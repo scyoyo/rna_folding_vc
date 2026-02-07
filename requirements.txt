@@ -1,0 +1,5 @@
+pandas
+numpy
+torch
+# e3nn is optional; install if you plan to run equivariant refinement
+# e3nn
